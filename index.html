@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A college awareness website that encourages students to save electricity.">
+  <title>Save Electricity | College Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#home"><span class="logo-icon">⚡</span> Eco<span>Campus</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#tips">Tips</a>
+        <a href="#calculator">Calculator</a><a href="#quiz">Quiz</a>
+        <a href="#challenge">Challenge</a><a href="#dashboard">Dashboard</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">SMALL ACTIONS. BIG IMPACT.</span>
+          <h1>Save Electricity.<br><span>Save Our Future.</span></h1>
+          <p>Let's make our campus greener by using electricity wisely. Switch off what you don't need and inspire others to do the same.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tips">Explore Saving Tips</a>
+            <a class="btn btn-outline" href="#pledge">Take the Pledge</a>
+          </div>
+          <div class="hero-note">🌱 Every switch matters. Make energy saving a habit.</div>
+        </div>
+        <div class="hero-art" aria-label="Electricity saving illustration">
+          <div class="sun-orbit"></div><div class="bulb">💡</div>
+          <div class="leaf leaf-one">🍃</div><div class="leaf leaf-two">🌿</div>
+          <div class="art-caption"><strong>Be the change</strong><span>Power down waste</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div><strong id="pledgeStat">0</strong><span>Student pledges</span></div>
+        <div><strong id="quizStat">0</strong><span>Quiz attempts</span></div>
+        <div><strong id="feedbackStat">0</strong><span>Suggestions shared</span></div>
+        <div><strong>24/7</strong><span>Save energy mindset</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">ABOUT THE PROJECT</span><h2>A smarter, greener campus starts with us</h2>
+          <p>This website spreads awareness about responsible electricity use in classrooms, laboratories, libraries and other college spaces.</p>
+        </div>
+        <div class="cards three">
+          <article class="info-card"><div class="card-icon">🎯</div><h3>Our Aim</h3><p>Encourage students and staff to reduce unnecessary electricity consumption.</p></article>
+          <article class="info-card"><div class="card-icon">🌍</div><h3>Our Mission</h3><p>Build simple daily habits that support energy conservation and environmental care.</p></article>
+          <article class="info-card"><div class="card-icon">🤝</div><h3>Our Role</h3><p>Work together to switch off unused lights, fans and equipment around campus.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="tips">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">EASY HABITS</span><h2>Electricity-saving tips</h2><p>Small steps can make a meaningful difference when everyone participates.</p></div>
+        <div class="cards three">
+          <article class="tip-card"><div class="card-icon">💡</div><h3>Use daylight</h3><p>Open curtains and use natural light when it is bright enough.</p></article>
+          <article class="tip-card"><div class="card-icon">🌀</div><h3>Switch off fans</h3><p>Turn off fans when classrooms or rooms are empty.</p></article>
+          <article class="tip-card"><div class="card-icon">🔌</div><h3>Unplug safely</h3><p>Disconnect chargers and devices when they are no longer needed, where safe to do so.</p></article>
+          <article class="tip-card"><div class="card-icon">💚</div><h3>Choose LED lights</h3><p>Use energy-efficient LED lighting wherever suitable.</p></article>
+          <article class="tip-card"><div class="card-icon">🖥️</div><h3>Enable sleep mode</h3><p>Use power-saving settings on computers and screens.</p></article>
+          <article class="tip-card"><div class="card-icon">🚪</div><h3>Check before leaving</h3><p>Make a quick lights-and-fans check before leaving a room.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="container calculator-layout">
+        <div><span class="eyebrow">KNOW YOUR USAGE</span><h2>Electricity consumption calculator</h2>
+          <p>Estimate how much electrical energy an appliance uses. One unit of electricity is equal to one kilowatt-hour (kWh).</p>
+          <div class="formula-box"><strong>Formula</strong><br>Energy (kWh) = Power (W) × Hours ÷ 1000</div>
+        </div>
+        <form class="panel calculator-form" id="calculatorForm">
+          <label for="appliance">Appliance name</label><input id="appliance" type="text" placeholder="Example: Fan" required maxlength="40">
+          <div class="form-row"><div><label for="wattage">Power (watts)</label><input id="wattage" type="number" min="1" max="100000" placeholder="75" required></div>
+          <div><label for="hours">Hours per day</label><input id="hours" type="number" min="0.1" max="24" step="0.1" placeholder="8" required></div></div>
+          <label for="days">Number of days</label><input id="days" type="number" min="1" max="365" value="30" required>
+          <button class="btn btn-primary full-width" type="submit">Calculate Usage</button>
+          <div class="result-box" id="calculatorResult" aria-live="polite">Your result will appear here.</div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="quiz">
+      <div class="container narrow">
+        <div class="section-heading"><span class="eyebrow">TEST YOUR KNOWLEDGE</span><h2>Electricity awareness quiz</h2><p>Answer these questions and see how much you know about saving energy.</p></div>
+        <div class="panel quiz-panel">
+          <div class="quiz-top"><span id="questionCount">Question 1 of 5</span><span id="quizProgressText">0% completed</span></div>
+          <div class="progress"><div id="quizProgress"></div></div>
+          <h3 id="questionText">Loading question...</h3>
+          <div id="answerOptions" class="answer-options"></div>
+          <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+          <div class="quiz-actions"><button class="btn btn-outline" id="nextQuestion" disabled>Next Question</button><button class="text-button" id="restartQuiz">Restart quiz</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="challenge">
+      <div class="container challenge-layout">
+        <div><span class="eyebrow">TODAY'S GREEN ACTION</span><h2>Take the daily challenge</h2>
+          <p>Choose one simple action and complete it today. Encourage a friend to join you.</p>
+          <button class="btn btn-primary" id="completeChallenge">Mark challenge complete</button>
+          <p id="challengeMessage" class="small-message" aria-live="polite"></p>
+        </div>
+        <div class="challenge-card"><div class="challenge-icon">🌿</div><span class="eyebrow">TODAY'S CHALLENGE</span><h3 id="challengeText">Switch off lights and fans when leaving an empty classroom.</h3><div class="challenge-count"><strong id="challengeCount">0</strong><span>challenges completed on this browser</span></div></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="pledge">
+      <div class="container pledge-layout">
+        <div><span class="eyebrow">MAKE A PROMISE</span><h2>Take the electricity-saving pledge</h2><p>Make a personal commitment to use electricity responsibly at college and at home.</p>
+          <ul class="check-list"><li>Switch off unused lights and fans.</li><li>Use electrical appliances responsibly.</li><li>Encourage friends to save energy.</li></ul>
+        </div>
+        <form class="panel" id="pledgeForm"><h3>My Green Pledge</h3><label for="studentName">Student name</label><input id="studentName" type="text" placeholder="Enter your name" maxlength="60" required>
+          <label for="studentClass">Class / Department (optional)</label><input id="studentClass" type="text" placeholder="Example: CSE - 3rd Semester" maxlength="60">
+          <label class="checkbox-label"><input id="pledgeAgree" type="checkbox" required> I promise to save electricity and encourage others.</label>
+          <button class="btn btn-primary full-width" type="submit">Submit My Pledge</button><p id="pledgeMessage" class="small-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="dashboard">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">YOUR ACTIVITY</span><h2>Awareness dashboard</h2><p>These counts show activity recorded on this browser only.</p></div>
+        <div class="cards three dashboard-cards">
+          <div class="metric-card"><span>🤝</span><strong id="dashPledges">0</strong><p>Pledges submitted</p></div>
+          <div class="metric-card"><span>🧠</span><strong id="dashQuizzes">0</strong><p>Quiz attempts</p></div>
+          <div class="metric-card"><span>💬</span><strong id="dashFeedback">0</strong><p>Feedback messages</p></div>
+        </div>
+        <div class="panel recent-panel"><h3>Recent activity</h3><ul id="activityList"><li>No activity yet. Try the quiz or submit a pledge!</li></ul></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="contact">
+      <div class="container contact-layout">
+        <div><span class="eyebrow">WE VALUE YOUR IDEAS</span><h2>Share your suggestions</h2><p>Tell us how our college can encourage electricity conservation. This demo saves feedback in your browser only.</p>
+          <div class="contact-note">📩 Your ideas can inspire positive change across campus.</div>
+        </div>
+        <form class="panel" id="feedbackForm"><label for="feedbackName">Your name (optional)</label><input id="feedbackName" type="text" maxlength="60" placeholder="Enter your name">
+          <label for="feedbackType">Suggestion category</label><select id="feedbackType"><option>Energy-saving idea</option><option>Campus improvement</option><option>Website suggestion</option><option>Other</option></select>
+          <label for="feedbackText">Your feedback</label><textarea id="feedbackText" rows="4" maxlength="500" placeholder="Write your suggestion..." required></textarea>
+          <button class="btn btn-primary full-width" type="submit">Submit Feedback</button><p id="feedbackMessage" class="small-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">⚡ Eco<span>Campus</span></a><p>Save Electricity Awareness in College</p><p>© <span id="year"></span> College Awareness Project. Learn • Act • Save.</p></div></footer>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
